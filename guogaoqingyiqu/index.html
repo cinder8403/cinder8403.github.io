@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国高淸一区_国高淸一区产业园区_国高淸一区创新服务</title>
+<meta name="description" content="国高淸一区是聚焦高新技术产业与创新服务的品牌园区，提供办公空间、政策申报、产学研对接与人才安居配套，助力企业稳步成长。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3f8f;
+  --brand-soft:#e8f1ff;
+  --accent:#12b3a4;
+  --ink:#152238;
+  --ink-soft:#4a5875;
+  --line:#d8e2f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,34,56,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.3px}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+.section{padding:clamp(48px,7vw,88px) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;
+}
+.lead{color:var(--ink-soft);max-width:760px}
+
+/* ---------- 顶部导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:6px;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+nav.main-nav a.active{color:var(--brand-deep);font-weight:700;background:var(--brand-soft)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;
+  padding:11px 20px;border-radius:11px;font-size:.94rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep)}
+.btn-ghost:hover{background:#d7e6ff}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:8px 10px;cursor:pointer;font-size:1.15rem;color:var(--brand-deep);line-height:1;
+}
+.nav-search{position:relative}
+.nav-search input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:9px 14px;font-size:.9rem;width:170px;font-family:inherit;color:var(--ink);
+  transition:.2s;
+}
+.nav-search input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15);width:210px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b3f8f 0%,#1f6feb 52%,#12b3a4 130%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 70% 0%,rgba(255,255,255,.18),transparent 60%);
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(56px,8vw,100px) 0;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);font-weight:800;margin-bottom:18px}
+.hero p{color:rgba(255,255,255,.92);font-size:clamp(.95rem,1.6vw,1.08rem);max-width:560px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 28px}
+.hero-tags span{
+  font-size:.83rem;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn-light{background:#fff;color:var(--brand-deep)}
+.btn-light:hover{transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-outline:hover{background:rgba(255,255,255,.14)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,24,58,.4);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.hero-stats div{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:12px 10px;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats small{font-size:.76rem;color:rgba(255,255,255,.85)}
+
+/* ---------- 通用卡片 ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card-hover:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(21,34,56,.14);border-color:#bcd4f7}
+
+/* ---------- 概览 ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:34px}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-points{display:grid;gap:14px;margin-top:20px}
+.about-points li{display:flex;gap:12px;align-items:flex-start}
+.dot{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;margin-top:2px;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+
+/* ---------- 数据带 ---------- */
+.stats-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:clamp(28px,5vw,44px) 0;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--brand-deep);font-weight:800}
+.stats-grid span{color:var(--ink-soft);font-size:.88rem}
+
+/* ---------- 服务模块 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.chip{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.88rem;color:var(--ink-soft);font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin-top:6px;min-height:22px}
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
+.service-card{padding:26px 22px;display:flex;flex-direction:column;gap:10px}
+.service-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.service-card p{color:var(--ink-soft);font-size:.93rem;flex:1}
+.service-card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);padding:30px;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:22px;
+}
+
+/* ---------- 案例 ---------- */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.case-card{overflow:hidden;display:flex;flex-direction:column}
+.case-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.case-card:hover img{transform:scale(1.05)}
+.case-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.case-body p{color:var(--ink-soft);font-size:.92rem;flex:1}
+.case-meta{font-size:.8rem;color:var(--accent);font-weight:700}
+.case-actions{display:flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 12px;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fff0f3;border-color:#ffb3c4;color:#d6336c;font-weight:600}
+.mini-btn.saved{background:#e9fbf6;border-color:#8fe3d0;color:#0b8a76;font-weight:600}
+
+/* ---------- 资讯 ---------- */
+.news-list{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;margin-top:30px}
+.news-main{display:grid;gap:16px}
+.news-item{padding:20px 22px;display:grid;gap:6px}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.news-item p{color:var(--ink-soft);font-size:.92rem}
+.news-aside{padding:24px 22px;height:fit-content}
+.news-aside h3{margin-bottom:14px}
+.news-aside li{padding:12px 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.news-aside li:last-child{border-bottom:none}
+.news-aside li b{color:var(--brand-deep);font-size:.78rem;margin-right:6px}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{max-width:840px;margin:30px auto 0;display:grid;gap:12px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq button:hover{color:var(--brand-deep)}
+.faq .icon{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq.open .icon{transform:rotate(45deg)}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq .answer p{padding:0 20px 18px}
+
+/* ---------- 联系 / 表单 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#0b3f8f,#1f6feb 70%,#12b3a4);
+  color:#fff;border-radius:22px;padding:clamp(30px,5vw,54px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.9);font-size:.95rem}
+.contact-form{display:grid;gap:12px}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:rgba(255,255,255,.75)}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #fff;background:rgba(255,255,255,.22)}
+.form-tip{font-size:.85rem;color:#d6ffe9;min-height:20px}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0d1b32;color:#c6d3e8;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding:clamp(40px,6vw,64px) 0 30px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer li{margin-bottom:9px;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .brand-line{color:#8fa4c4;font-size:.86rem;margin-top:12px;max-width:300px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding:18px 0;font-size:.82rem;
+  color:#8fa4c4;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#0d1b32;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:1024px){
+  .cards-grid,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .menu-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;top:68px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:12px 4vw 20px;box-shadow:0 16px 30px rgba(21,34,56,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{padding:12px 14px;font-size:1rem}
+  .nav-search{display:none}
+  .hero-grid{padding:44px 0 52px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .cards-grid,.case-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="国高淸一区首页">
+      <span class="mark" aria-hidden="true">国</span>
+      <span>国高淸一区</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">园区概览</a></li>
+        <li><a href="#services">创新服务</a></li>
+        <li><a href="#cases">企业案例</a></li>
+        <li><a href="#news">园区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">入驻咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="nav-search">
+        <label class="sr-only" for="navSearch">搜索园区服务</label>
+        <input id="navSearch" type="search" placeholder="搜索服务 / 案例" autocomplete="off">
+      </div>
+      <a class="btn btn-primary" href="#contact">预约参观</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff">国高淸一区 · 创新产业社区</span>
+        <h1 id="heroTitle">国高淸一区：让创新企业在一区里稳步生长</h1>
+        <p>国高淸一区以高新技术产业为主线，围绕办公空间、政策申报、产学研协同与人才安居四条服务链，为不同成长阶段的企业提供可落地的一区解决方案。从初次选址到规模化扩张，国高淸一区始终把服务做在企业需要之前。</p>
+        <div class="hero-tags" aria-hidden="true">
+          <span>一区办公空间</span>
+          <span>政策申报辅导</span>
+          <span>产学研对接</span>
+          <span>人才安居配套</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#services">查看创新服务</a>
+          <a class="btn btn-outline" href="#contact">预约实地考察</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>420+</b><small>在园企业</small></div>
+          <div><b>96%</b><small>续租满意度</small></div>
+          <div><b>38</b><small>专业服务伙伴</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="国高淸一区现代办公园区建筑外景" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <span class="eyebrow">园区概览</span>
+      <h2 id="aboutTitle">国高淸一区是一个怎样的一区</h2>
+      <p class="lead">国高淸一区并非单一的写字楼集合，而是把产业服务、空间运营和社区生活编织在一起的一区型创新社区。我们把企业最常遇到的选址、合规、融资、招聘、供应链五类问题，拆解成一区可被调用的标准服务，让企业把精力放回业务本身。</p>
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="国高淸一区共享办公区内的协作工位与会议空间" loading="lazy" width="900" height="620">
+        </div>
+        <div>
+          <h3>一区里的四条服务主线</h3>
+          <ul class="about-points">
+            <li><span class="dot" aria-hidden="true">1</span><div><strong>空间与设施：</strong>国高淸一区提供从独立办公室、联合工位到中试场地的梯度空间，支持企业按季度弹性调整面积。</div></li>
+            <li><span class="dot" aria-hidden="true">2</span><div><strong>政策与合规：</strong>一区组建政策服务小组，梳理高新技术企业认定、研发费用归集、知识产权布局等关键节点，减少企业试错成本。</div></li>
+            <li><span class="dot" aria-hidden="true">3</span><div><strong>产学研协同：</strong>国高淸一区与多所高校实验室建立常态化对接机制，让技术需求与科研成果在一区内完成匹配。</div></li>
+            <li><span class="dot" aria-hidden="true">4</span><div><strong>人才与生活：</strong>一区周边配套人才公寓、通勤接驳与园区食堂，帮助企业解决新员工落地的现实问题。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section class="stats-band" aria-label="国高淸一区运营数据">
+    <div class="container stats-grid">
+      <div><b>12.6万㎡</b><span>一区运营空间总面积</span></div>
+      <div><b>420+</b><span>在园企业与团队</span></div>
+      <div><b>1.8万</b><span>一区日均在岗人数</span></div>
+      <div><b>260+</b><span>年度服务活动场次</span></div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <span class="eyebrow">创新服务</span>
+      <h2 id="servicesTitle">国高淸一区可调用的服务模块</h2>
+      <p class="lead">一区服务按企业成长阶段划分，既可以单项调用，也可以组合成一区专属服务包。输入关键词即可筛选相关服务内容。</p>
+      <div class="filter-bar" role="group" aria-label="服务分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="space">空间设施</button>
+        <button class="chip" data-cat="policy">政策合规</button>
+        <button class="chip" data-cat="tech">产学研</button>
+        <button class="chip" data-cat="talent">人才生活</button>
+      </div>
+      <p class="search-hint" id="searchHint">当前展示国高淸一区全部服务模块，共 6 项。</p>
+      <div class="cards-grid" id="serviceGrid">
+        <article class="card card-hover service-card" data-cat="space" data-keys="办公 空间 选址 工位">
+          <div class="service-icon" aria-hidden="true">⌂</div>
+          <span class="tagline">SPACE</span>
+          <h3>一区弹性办公空间</h3>
+          <p>国高淸一区提供 30㎡ 至 1200㎡ 的多种空间形态，支持短租与扩租衔接，企业无需为不确定的团队规模一次性承担长期成本。</p>
+        </article>
+        <article class="card card-hover service-card" data-cat="space" data-keys="中试 实验室 场地 设备">
+          <div class="service-icon" aria-hidden="true">⚙</div>
+          <span class="tagline">LAB</span>
+          <h3>共享中试与实验场地</h3>
+          <p>一区配置共享测试与装配场地，按小时预约使用，适合硬件团队在小批量验证阶段快速推进，避免自建场地的闲置浪费。</p>
+        </article>
+        <article class="card card-hover service-card" data-cat="policy" data-keys="政策 申报 高企 认定 补贴">
+          <div class="service-icon" aria-hidden="true">☑</div>
+          <span class="tagline">POLICY</span>
+          <h3>政策申报伴随式辅导</h3>
+          <p>一区政策小组按季度更新申报日历，协助企业梳理研发项目、归集费用并准备材料，让国高淸一区的企业少走弯路。</p>
+        </article>
+        <article class="card card-hover service-card" data-cat="policy" data-keys="知识产权 专利 商标 合规">
+          <div class="service-icon" aria-hidden="true">§</div>
+          <span class="tagline">IP</span>
+          <h3>知识产权布局咨询</h3>
+          <p>围绕专利、软著与商标三类核心资产，一区联合专业机构提供布局建议与风险排查，帮助企业在融资与投标时更从容。</p>
+        </article>
+        <article class="card card-hover service-card" data-cat="tech" data-keys="高校 科研 对接 技术 产学研">
+          <div class="service-icon" aria-hidden="true">◎</div>
+          <span class="tagline">TECH</span>
+          <h3>产学研需求对接</h3>
+          <p>企业提交技术需求后，国高淸一区在一区合作高校与院所中筛选匹配团队，组织小范围闭门对接，提升沟通效率。</p>
+        </article>
+        <article class="card card-hover service-card" data-cat="talent" data-keys="人才 公寓 招聘 通勤 餐饮">
+          <div class="service-icon" aria-hidden="true">☺</div>
+          <span class="tagline">TALENT</span>
+          <h3>人才安居与招聘支持</h3>
+          <p>一区联动周边人才公寓与通勤班车，并提供联合招聘会与实习基地对接，让新同事更快融入一区的工作节奏。</p>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有匹配的国高淸一区服务模块，请尝试其他关键词。</div>
+    </div>
+  </section>
+
+  <!-- 案例 -->
+  <section class="section" id="cases" aria-labelledby="casesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">企业案例</span>
+      <h2 id="casesTitle">在国高淸一区成长起来的企业</h2>
+      <p class="lead">以下案例展示不同类型企业如何借助一区服务推进关键阶段。点击喜欢或收藏，可以看到当前状态变化。</p>
+      <div class="case-grid">
+        <article class="card card-hover case-card">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="国高淸一区智能传感企业研发人员调试样机" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="case-meta">智能传感 · 一区成长 3 年</span>
+            <h3>从 6 个工位到整层研发中心</h3>
+            <p>这家团队最初在国高淸一区租用 6 个联合工位，第二年通过一区中试场地完成样机验证，第三年扩租至整层研发中心，团队规模增长到 68 人。</p>
+            <div class="case-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">126</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card card-hover case-card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="国高淸一区软件团队在新办公室内讨论产品方案" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="case-meta">工业软件 · 一区成长 2 年</span>
+            <h3>政策辅导带来的申报节奏</h3>
+            <p>一区政策小组帮企业建立研发项目台账，梳理出 4 个可申报方向，企业当年顺利完成材料准备，并在一区对接会上找到第二位产业客户。</p>
+            <div class="case-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">88</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card card-hover case-card">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=70" alt="国高淸一区新材料企业负责人在对接会上介绍项目" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="case-meta">新材料 · 一区成长 4 年</span>
+            <h3>一场闭门对接会促成联合实验</h3>
+            <p>通过国高淸一区的产学研对接机制，企业与高校实验室成立联合实验小组，把原本需要 9 个月的验证周期压缩到 5 个月，产品提前进入客户测试。</p>
+            <div class="case-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="like-count">203</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <span class="eyebrow">园区资讯</span>
+      <h2 id="newsTitle">国高淸一区近期动态与观察</h2>
+      <div class="news-list">
+        <div class="news-main">
+          <article class="card news-item">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>一区服务窗口试行“一次告知”清单</h3>
+            <p>国高淸一区将空间签约、门禁开通、政策咨询等高频事项整理成一张清单，企业只需一次提交即可完成多项登记，平均办理时间缩短至 1.5 个工作日。</p>
+          </article>
+          <article class="card news-item">
+            <time datetime="2026-11-12">2026-11-12</time>
+            <h3>第四季度产学研对接会在国高淸一区举行</h3>
+            <p>本场对接会聚焦智能装备与新材料两个方向，共有 18 家企业提交技术需求，现场形成 9 组初步合作意向，一区将持续跟进后续实验安排。</p>
+          </article>
+          <article class="card news-item">
+            <time datetime="2026-10-30">2026-10-30</time>
+            <h3>一区人才公寓新增一批短租房间</h3>
+            <p>为缓解新入职员工过渡期住宿问题，国高淸一区协调周边人才公寓开放短租房间，支持按三个月起租，并配套一区通勤班车早晚各两班。</p>
+          </article>
+          <article class="card news-item">
+            <time datetime="2026-10-08">2026-10-08</time>
+            <h3>国高淸一区共享中试场地完成设备更新</h3>
+            <p>本次更新补充了高精度测量与环境测试设备，一区在园企业可通过线上预约按小时使用，硬件团队的小批量验证效率将进一步提升。</p>
+          </article>
+        </div>
+        <aside class="card news-aside" aria-label="一区服务观察">
+          <h3>一区服务观察</h3>
+          <ul>
+            <li><b>趋势</b>企业选址更看重空间弹性，一区小面积办公需求同比上升。</li>
+            <li><b>提示</b>高企认定材料准备周期通常需要 2 至 3 个月，宜提前规划。</li>
+            <li><b>节奏</b>一区季度政策日历已更新至 2027 年第一季度。</li>
+            <li><b>建议</b>硬件团队可优先预约共享中试场地做小批量验证。</li>
+            <li><b>观察</b>联合招聘会的实习岗位匹配周期正在缩短。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle" style="text-align:center">关于国高淸一区的常见问题</h2>
+      <div class="faq-wrap">
+        <div class="faq">
+          <button aria-expanded="false">国高淸一区适合什么阶段的团队入驻？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>国高淸一区覆盖从联合工位到独立整层的多种空间形态，既适合十人以内的早期团队，也适合需要中试场地和独立研发区的成长型企业。一区会根据团队规模和业务节奏给出空间组合建议。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">入驻一区后能获得哪些政策类支持？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>一区政策小组提供申报日历、材料清单梳理、研发费用归集辅导以及知识产权布局建议。企业可按需预约一对一咨询，一区也会在关键申报节点前提醒企业准备。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">共享中试场地如何预约和使用？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>在园企业可在线提交预约，说明使用时长与设备需求，一区运营团队会在一个工作日内确认档期。使用前需完成安全须知签署，部分设备需要操作人员持证使用。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">国高淸一区周边的生活配套齐全吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>一区周边配套园区食堂、便利店、人才公寓与通勤班车，步行范围内还有健身与休闲空间。对于新入职员工，一区可协助对接过渡期短租住房。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">如何预约到国高淸一区实地参观？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="answer"><p>可通过页面底部的咨询表单留下联系方式与参观意向，一区服务人员会在两个工作日内联系确认时间，并安排对应空间与服务模块的现场讲解。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 咨询 -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">预约参观国高淸一区</h2>
+          <p>留下您的联系方式与关注方向，一区服务人员会结合团队阶段给出空间与服务建议。我们更愿意先了解业务，再谈面积。</p>
+          <p style="margin-top:14px;font-size:.88rem">咨询时段：工作日 9:00–18:00</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label class="sr-only" for="cName">您的称呼</label>
+          <input id="cName" name="name" type="text" placeholder="您的称呼" required>
+          <label class="sr-only" for="cPhone">联系电话</label>
+          <input id="cPhone" name="phone" type="tel" placeholder="联系电话" required>
+          <label class="sr-only" for="cNote">关注方向</label>
+          <textarea id="cNote" name="note" rows="3" placeholder="关注方向，例如：办公空间、政策申报、中试场地"></textarea>
+          <button class="btn btn-light" type="submit" style="justify-content:center">提交预约</button>
+          <p class="form-tip" id="formTip" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>国高淸一区</h3>
+        <p class="brand-line">国高淸一区以高新技术产业服务为主线，为不同成长阶段的企业提供空间、政策、技术与人才支持，让一区成为可持续生长的创新社区。</p>
+      </div>
+      <div>
+        <h3>一区服务</h3>
+        <ul>
+          <li><a href="#services">弹性办公空间</a></li>
+          <li><a href="#services">共享中试场地</a></li>
+          <li><a href="#services">政策申报辅导</a></li>
+          <li><a href="#services">产学研对接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解一区</h3>
+        <ul>
+          <li><a href="#about">园区概览</a></li>
+          <li><a href="#cases">企业案例</a></li>
+          <li><a href="#news">园区资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与咨询</h3>
+        <ul>
+          <li><a href="#contact">预约参观</a></li>
+          <li><button class="mini-btn" id="copyLink" type="button" style="border:none;background:none;padding:0;font-size:.88rem">复制本页链接</button></li>
+          <li><button class="mini-btn" id="shareBtn" type="button" style="border:none;background:none;padding:0;font-size:.88rem">分享一区页面</button></li>
+          <li><a href="#contact">服务咨询入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国高淸一区 · 创新产业社区</span>
+      <span>国高淸一区产业园区 | 国高淸一区创新服务</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 服务筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .service-card'));
+  var hint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var navSearch = document.getElementById('navSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (navSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + card.dataset.keys).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(kw){
+      hint.textContent = '关键词“' + navSearch.value.trim() + '”匹配到 ' + visible + ' 项国高淸一区服务模块。';
+    }else{
+      hint.textContent = '当前展示国高淸一区' + (currentCat === 'all' ? '全部' : '筛选') + '服务模块，共 ' + visible + ' 项。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  navSearch.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(liked ? '已记录您对国高淸一区案例的喜欢' : '已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该一区案例' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var btn = faq.querySelector('button');
+    var answer = faq.querySelector('.answer');
+    btn.addEventListener('click', function(){
+      var isOpen = faq.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('.answer').style.maxHeight = null;
+        f.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        faq.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 表单 */
+  var form = document.getElementById('contactForm');
+  var formTip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name || !phone){
+      formTip.textContent = '请填写称呼与联系电话，方便一区服务人员与您联系。';
+      return;
+    }
+    if(!/^[0-9+\-\s]{6,20}$/.test(phone)){
+      formTip.textContent = '联系电话格式似乎不正确，请检查后再提交。';
+      return;
+    }
+    formTip.textContent = '预约已提交，一区服务人员将在两个工作日内与您联系。';
+    form.reset();
+    showToast('国高淸一区预约信息已提交');
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('国高淸一区页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'国高淸一区', text:'国高淸一区创新产业社区', url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可将地址栏链接分享给同事，了解国高淸一区');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国高淸一区",
+  "alternateName": "国高淸一区创新产业社区",
+  "url": "https://www.example.com/",
+  "description": "国高淸一区是聚焦高新技术产业与创新服务的品牌园区，提供办公空间、政策申报、产学研对接与人才安居配套。",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "knowsAbout": ["产业园区", "创新服务", "政策申报", "产学研对接", "人才安居"],
+  "makesOffer": [
+    {"@type": "Offer", "name": "一区弹性办公空间"},
+    {"@type": "Offer", "name": "共享中试与实验场地"},
+    {"@type": "Offer", "name": "政策申报伴随式辅导"},
+    {"@type": "Offer", "name": "产学研需求对接"}
+  ]
+}
+</script>
+</body>
+</html>
